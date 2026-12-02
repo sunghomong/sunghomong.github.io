@@ -900,6 +900,45 @@ order: 4
                                     <div class="text-md-right col-sm-12 col-md-3">
                                         <div class="row">
                                             <div class="col-md-12">
+                                                <h4 style="color:gray">2026. 11 ~ 현재</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-9">
+                                        <h4>TABLE LINKER (테이블링커)</h4>
+                                        <i style="color:gray">매장과 손님을 연결하는 B2B SaaS형 테이블 커뮤니케이션 플랫폼</i>
+                                        <ul class="pt-2">
+                                            <li>개인 사이드 프로젝트로 기획부터 백엔드·프론트엔드·DB 설계까지 단독 구축</li>
+                                            <li>QR·매장 인증 코드 입장과 닉네임 세션, JWT Bearer 인증으로 손님과 매장 연결 흐름 구현</li>
+                                            <li>WebSocket 기반 실시간 채팅을 구현하고, 채팅방 단위로 라이어 게임 등 미니게임을 제공</li>
+                                            <li>채팅방 참여/퇴장, 메시지 페이징, 읽음 처리 등 테이블 단위 커뮤니케이션 흐름 구현</li>
+                                            <li>매장별 피드(게시물·좋아요·댓글)와 메뉴판을 제공하고, 매장 단위 커스터마이징을 고려한 구조로 확장</li>
+                                            <li>Flyway 기반 스키마 버전 관리와 PostgreSQL/Docker 로컬 환경으로 마이그레이션·API 테스트 체계화</li>
+                                            <li>
+                                                <strong>Skill Keywords</strong>
+                                                <div>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Java</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Spring Boot</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">MyBatis</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">PostgreSQL</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Flyway</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">JWT</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">WebSocket</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">React</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">TypeScript</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Docker</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Cursor</span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-5">
+                                <div class="row">
+                                    <div class="text-md-right col-sm-12 col-md-3">
+                                        <div class="row">
+                                            <div class="col-md-12">
                                                 <h4 style="color:gray">2023. 10 ~ 2023.11</h4>
                                             </div>
                                         </div>
@@ -928,7 +967,7 @@ order: 4
                                         </ul>
                                     </div>
                                 </div>
-                            </div>                            
+                            </div>
                         </div>
                     </div>
                 </div>
