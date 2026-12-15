@@ -905,7 +905,7 @@ order: 4
                                         </div>
                                     </div>
                                     <div class="col-sm-12 col-md-9">
-                                        <h4>TABLE LINKER (테이블링커)</h4>
+                                        <h4>Tetheri (테더리)</h4>
                                         <i style="color:gray">매장과 손님을 연결하는 B2B SaaS형 테이블 커뮤니케이션 플랫폼</i>
                                         <ul class="pt-2">
                                             <li>개인 사이드 프로젝트로 기획부터 백엔드·프론트엔드·DB 설계까지 단독 구축</li>
