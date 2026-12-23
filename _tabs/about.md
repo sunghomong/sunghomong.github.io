@@ -411,7 +411,7 @@ order: 4
                             </div>
                         </li>
                     </ul>
-                    <p class="text-right"><small>Latest Updated</small> <span class="badge badge-secondary">2026. 11. 23</span></p>
+                    <p class="text-right"><small>Latest Updated</small> <span class="badge badge-secondary">2026. 12. 23</span></p>
                 </div>
             </div>
         </div>
@@ -547,7 +547,7 @@ order: 4
                                     </div>
                                     <div class="col-12 col-md-4">
                                         <ul>
-                                            <li>ChatGPT</li>
+                                            <li>Claude</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-md-4">
@@ -595,7 +595,7 @@ order: 4
                 <div class="col">
                     <div class="pb-5 row">
                         <div class="col">
-                            <h2 style="color:#3c78d8">WORK EXPERIENCE   <span style="font-size:50%"><span class="badge badge-secondary">총 2년 9개월</span></span></h2>
+                            <h2 style="color:#3c78d8">WORK EXPERIENCE   <span style="font-size:50%"><span class="badge badge-secondary">총 2년 10개월</span></span></h2>
                         </div>
                     </div>
                     <div>
@@ -604,7 +604,7 @@ order: 4
                                 <h4 style="color:gray">2024. 03 ~</h4>
                             </div>
                             <div class="col-sm-12 col-md-9">
-                                <h4 style="display:inline-flex;align-items:center">옴니 D&C - 옴니케어 (omnicare) <span style="font-size:65%;display:inline-flex;align-items:center"><span class="ml-1 badge badge-info" style="margin-left: 3px;">2년 9개월</span></span></h4>
+                                <h4 style="display:inline-flex;align-items:center">옴니 D&C - 옴니케어 (omnicare) <span style="font-size:65%;display:inline-flex;align-items:center"><span class="ml-1 badge badge-info" style="margin-left: 3px;">2년 10개월</span></span></h4>
                             </div>
                         </div>
                         <div class="mt-2 row">
@@ -928,6 +928,7 @@ order: 4
                                                     <span style="font-weight:400" class="mr-1 badge badge-secondary">TypeScript</span>
                                                     <span style="font-weight:400" class="mr-1 badge badge-secondary">Docker</span>
                                                     <span style="font-weight:400" class="mr-1 badge badge-secondary">Cursor</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Claude</span>
                                                 </div>
                                             </li>
                                         </ul>
@@ -1394,7 +1395,7 @@ order: 4
                             </div>
                         </li>
                     </ul>
-                    <p class="text-right"><small>Latest Updated</small> <span class="badge badge-secondary">2026. 11. 23</span></p>
+                    <p class="text-right"><small>Latest Updated</small> <span class="badge badge-secondary">2026. 12. 23</span></p>
                 </div>
             </div>
         </div>
@@ -1530,7 +1531,7 @@ order: 4
                                     </div>
                                     <div class="col-12 col-md-4">
                                         <ul>
-                                            <li>ChatGPT</li>
+                                            <li>Claude</li>
                                         </ul>
                                     </div>
                                     <div class="col-12 col-md-4">
@@ -1578,7 +1579,7 @@ order: 4
                 <div class="col">
                     <div class="pb-5 row">
                         <div class="col">
-                            <h2 style="color:#3c78d8">WORK EXPERIENCE   <span style="font-size:50%"><span class="badge badge-secondary">2 years 9 months</span></span></h2>
+                            <h2 style="color:#3c78d8">WORK EXPERIENCE   <span style="font-size:50%"><span class="badge badge-secondary">2 years 10 months</span></span></h2>
                         </div>
                     </div>
                     <div>
@@ -1879,6 +1880,46 @@ order: 4
                     <div class="row">
                         <div class="col">
                             <div>
+                                <div class="row">
+                                    <div class="text-md-right col-sm-12 col-md-3">
+                                        <div class="row">
+                                            <div class="col-md-12">
+                                                <h4 style="color:gray">2026. 11 ~ Present</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-9">
+                                        <h4>Tetheri</h4>
+                                        <i style="color:gray">A B2B SaaS table-communication platform that connects stores and guests</i>
+                                        <ul class="pt-2">
+                                            <li>Planned and built the backend, frontend, and database alone as a personal side project</li>
+                                            <li>Connected guests and stores through QR or store auth-code entry, nickname sessions, and JWT Bearer authentication</li>
+                                            <li>Built real-time chat on WebSocket, and offered mini-games such as Liar Game in each chat room</li>
+                                            <li>Implemented table-level communication, including join and leave, message paging, and read receipts</li>
+                                            <li>Added a per-store feed (posts, likes, comments) and a menu, with a structure that can be customized per store</li>
+                                            <li>Used Flyway for schema versioning and a PostgreSQL/Docker local setup to organize migrations and API tests</li>
+                                            <li>
+                                                <strong>Skill Keywords</strong>
+                                                <div>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Java</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Spring Boot</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">MyBatis</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">PostgreSQL</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Flyway</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">JWT</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">WebSocket</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">React</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">TypeScript</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Docker</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Cursor</span>
+                                                    <span style="font-weight:400" class="mr-1 badge badge-secondary">Claude</span>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-5">
                                 <div class="row">
                                     <div class="text-md-right col-sm-12 col-md-3">
                                         <div class="row">
@@ -2215,7 +2256,7 @@ order: 4
                 <div class="text-center mt-4">
                     <div class="row">
                         <div class="col">
-                            <small>v.1.0.5 / <a href="https://github.com/sunghomong" target="_blank" rel="noreferrer noopener">Github</a></small>
+                            <small>v.1.0.6 / <a href="https://github.com/sunghomong" target="_blank" rel="noreferrer noopener">Github</a></small>
                         </div>
                     </div>
                 </div>
